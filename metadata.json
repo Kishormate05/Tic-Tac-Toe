@@ -1,0 +1,5 @@
+{
+  "name": "Zen Tic-Tac-Toe AI",
+  "description": "A modern, minimalist Tic-Tac-Toe game featuring an unbeatable AI powered by the Minimax algorithm, smooth animations, and a real-time scoreboard.",
+  "requestFramePermissions": []
+}
